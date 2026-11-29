@@ -21,7 +21,7 @@ on:
 
 env:
   TARGET: xiaomi_ax3600
-  REPO_URL: https://github.com/LiBwrt/LibWrt.git libwrt
+  REPO_URL: https://github.com/LiBwrt/LibWrt.git
   REPO_BRANCH: 25.12-nss
   FEEDS_CONF: feeds.conf.default
   CONFIG_FILE: ./config/xiaomi_ax3600_lib_nowifi.config
