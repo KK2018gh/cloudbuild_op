@@ -15,6 +15,7 @@ cp -rf feeds/settings/libffi/Makefile feeds/packages/libs/libffi/Makefile
 
 # 替换rtp2httpd
 git clone https://github.com/stackia/rtp2httpd.git feeds/rtp2httpd
+
 rm -rf feeds/packages/net/rtp2httpd
 cp -rf feeds/rtp2httpd/openwrt-support/rtp2httpd feeds/packages/net/rtp2httpd
 
