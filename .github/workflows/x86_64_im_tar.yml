@@ -22,7 +22,7 @@ on:
 env:
   TARGET: x86_64_im_tar
   REPO_URL: https://github.com/immortalwrt/immortalwrt.git
-  REPO_BRANCH: openwrt-25.12
+  REPO_BRANCH: master
   FEEDS_CONF: feeds.conf.default
   CONFIG_FILE: ./config/x86_64_im_tar.config
   DIY_P1_SH: ./scripts/im25-1.sh
@@ -263,7 +263,7 @@ jobs:
           分支：${{env.REPO_BRANCH}}
           机型：${{env.TARGET}}
           配置：${{env.CONFIG_FILE}}
-          内核：6.12
+          内核：6.18
 
     - name: Delete workflow runs
       uses: Mattraks/delete-workflow-runs@v2
