@@ -10,11 +10,11 @@ git clone https://github.com/KK2018gh/cloudbuild_settings.git feeds/settings
 rm -rf package/base-files/files/etc/banner
 cp -rf feeds/settings/ImmortalWRT/banner package/base-files/files/etc/banner
 
-rm -rf package/base-files/files/bin/config_generate
-cp -rf feeds/settings/ImmortalWRT/config_generate package/base-files/files/bin/config_generate
+# rm -rf package/base-files/files/bin/config_generate
+# cp -rf feeds/settings/ImmortalWRT/config_generate package/base-files/files/bin/config_generate
 
-rm -rf feeds/packages/libs/libffi/Makefile
-cp -rf feeds/settings/libffi/Makefile feeds/packages/libs/libffi/Makefile
+# rm -rf feeds/packages/libs/libffi/Makefile
+# cp -rf feeds/settings/libffi/Makefile feeds/packages/libs/libffi/Makefile
 
 # 替换rtp2httpd
 # git clone https://github.com/stackia/rtp2httpd.git feeds/rtp2httpd
